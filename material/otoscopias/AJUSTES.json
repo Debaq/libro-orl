@@ -1,0 +1,691 @@
+{
+ "basaran/eardrum/Abnormal/Earwax/100_0375.png": {
+  "brillo": 1,
+  "contraste": 1,
+  "dx": 0,
+  "dy": 0,
+  "lado": "od",
+  "nota": "tapon de erumen obstructivo",
+  "revisado": "2026-11-27",
+  "rot": 10,
+  "zoom": 1
+ },
+ "basaran/eardrum/Normal/100_0024.png": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap02_otitis_media_aguda_oi.jpg: Uribe 28"
+  ]
+ },
+ "basaran/eardrum/Normal/100_0065.png": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap04_paget_oi.jpg: Vallejos 10"
+  ]
+ },
+ "kpj/normal/Processed_10225.1.jpg": {
+  "brillo": 1,
+  "contraste": 1,
+  "dx": 0,
+  "dy": 0,
+  "lado": "od",
+  "nota": "",
+  "revisado": "2026-11-27",
+  "rot": 0,
+  "zoom": 1
+ },
+ "kpj/normal/Processed_10225.10.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_microvascular_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_10225.11.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap23_meniere_avanzado_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_10225.15.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap01_carcinoma_cae_od.jpg: Uribe 25, Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_10225.29.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap26_pendred_od.jpg: Vallejos 74"
+  ]
+ },
+ "kpj/normal/Processed_10225.31.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap30_nino_tpa_od.jpg: Vallejos 80"
+  ]
+ },
+ "kpj/normal/Processed_10225.4.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap08_salicilatos_oi.jpg: Vallejos 22"
+  ]
+ },
+ "kpj/normal/Processed_10225.6.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap30_mayor_ruido_od.jpg: Vallejos 82"
+  ]
+ },
+ "kpj/normal/Processed_10225.8.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap30_mayor_ruido_oi.jpg: Vallejos 82"
+  ]
+ },
+ "kpj/normal/Processed_1125.12.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap10_usher_od.jpg: Catipillán 3, Vallejos 28"
+  ]
+ },
+ "kpj/normal/Processed_1125.3.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap29_autoinmune_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_1125.4.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap19_nina_oi.jpg: Vallejos 54"
+  ]
+ },
+ "kpj/normal/Processed_11325.12.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap26_otoesclerosis_oi.jpg: Vallejos 72"
+  ]
+ },
+ "kpj/normal/Processed_11325.14.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap23_meniere_migrana_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_11325.16.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap10_pendred_od.jpg: Catipillán 3, Vallejos 26"
+  ]
+ },
+ "kpj/normal/Processed_11325.17.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_microvascular_oi.jpg: Catipillán 4, Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_11325.24.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap12_siderosis_oi.jpg: Vallejos 36"
+  ]
+ },
+ "kpj/normal/Processed_11325.25.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap07_p42_od.jpg: Catipillán 3",
+   "cap18_p42_od.jpg: misma foto del mismo paciente",
+   "cap19_p42_od.jpg: misma foto del mismo paciente",
+   "cap29_p42_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_11325.3.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap10_usher_oi.jpg: Vallejos 28"
+  ]
+ },
+ "kpj/normal/Processed_11325.34.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap07_conmocion_laberintica_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_11325.36.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap13_kernicterus_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_11325.46.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap14_prematuro_oi.jpg: Vallejos 43"
+  ]
+ },
+ "kpj/normal/Processed_11325.47.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap17_rubeola_congenita_oi.jpg: Vallejos 53"
+  ]
+ },
+ "kpj/normal/Processed_11325.56.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap15_mixta_otitis_cronica_oi.jpg: Vallejos 45"
+  ]
+ },
+ "kpj/normal/Processed_11325.7.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap16_uci_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_1325.10.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap28_primera_vez_od.jpg: Vallejos 77"
+  ]
+ },
+ "kpj/normal/Processed_16325.10.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap06_muesca_4k_oi.jpg: Vallejos 17"
+  ]
+ },
+ "kpj/normal/Processed_16325.33.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap15_mixta_otoesclerosis_oi.jpg: Vallejos 46"
+  ]
+ },
+ "kpj/normal/Processed_19125.1.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap15_fractura_transversal_od.jpg: Vallejos 50"
+  ]
+ },
+ "kpj/normal/Processed_19125.16.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap27_schwannoma_oi.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_19125.4.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap14_hipotermia_farmacos_oi.jpg: Vallejos 42"
+  ]
+ },
+ "kpj/normal/Processed_19425.11.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap07_laberintitis_od.jpg: Catipillán 3, Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_19425.4.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap12_hic_idiopatica_od.jpg: Vallejos 37"
+  ]
+ },
+ "kpj/normal/Processed_19425.7.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_schwannoma_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_20125.11.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_meniere_oi.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_20125.12.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap22_posterior_oi.jpg: Vallejos 56"
+  ]
+ },
+ "kpj/normal/Processed_20125.13.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap15_mixta_otoesclerosis_od.jpg: Vallejos 46"
+  ]
+ },
+ "kpj/normal/Processed_20125.6.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_otoesclerosis_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_20125.8.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap25_chiari_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_21325.5.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap22_geotropico_od.jpg: Vallejos 57"
+  ]
+ },
+ "kpj/normal/Processed_22125.21(1).jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_meniere_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_22125.22(1).jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap30_nino_tpa_oi.jpg: Vallejos 80"
+  ]
+ },
+ "kpj/normal/Processed_22125.31(1).jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_angulo_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_22125.46.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_laberintitis_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_22125.55.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap03_colesteatoma_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_22125.61.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_nf2_oi.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_22125.77.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap06_p33_od.jpg: Vallejos 11",
+   "cap18_p33_od.jpg: misma foto del mismo paciente"
+  ]
+ },
+ "kpj/normal/Processed_22125.78.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap08_ototoxica_oi.jpg: Vallejos 19"
+  ]
+ },
+ "kpj/normal/Processed_22125.8.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_schwannoma_oi.jpg: Catipillán 4, Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_22225.15.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap02_barotrauma_od.jpg: Uribe 30, Vallejos 7"
+  ]
+ },
+ "kpj/normal/Processed_22225.24.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap24_gentamicina_oi.jpg: Vallejos 63"
+  ]
+ },
+ "kpj/normal/Processed_22225.25.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap24_tuberculosis_od.jpg: Vallejos 64"
+  ]
+ },
+ "kpj/normal/Processed_22225.28.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap13_leucodistrofia_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_22225.43.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap06_p37_od.jpg: Vallejos 14",
+   "cap18_p37_od.jpg: misma foto del mismo paciente"
+  ]
+ },
+ "kpj/normal/Processed_22225.5.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap20_schwannoma_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_22325.29.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap25_farmaco_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_27425.4.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap16_normal_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_27425.9.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap14_toxico_metabolico_od.jpg: Vallejos 39"
+  ]
+ },
+ "kpj/normal/Processed_4425.14.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap24_canvas_oi.jpg: Vallejos 68"
+  ]
+ },
+ "kpj/normal/Processed_4425.20.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap27_neuritis_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_4425.21.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap28_primera_vez_oi.jpg: Vallejos 77"
+  ]
+ },
+ "kpj/normal/Processed_4425.34.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_schwannoma_oi.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_6125.1.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap03_disyuncion_cadena_oi.jpg: Catipillán 4"
+  ]
+ },
+ "kpj/normal/Processed_6125.13.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap21_aica_od.jpg: Catipillán 3"
+  ]
+ },
+ "kpj/normal/Processed_6125.15.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap17_cmv_congenito_od.jpg: Vallejos 52"
+  ]
+ },
+ "kpj/normal/Processed_6125.2.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap22_geotropico_oi.jpg: Vallejos 57"
+  ]
+ },
+ "kpj/normal/Processed_6125.23.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap06_trauma_acustico_agudo_od.jpg: Vallejos 15"
+  ]
+ },
+ "kpj/normal/Processed_6125.28.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap27_schwannoma_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_6125.41.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap14_prematuro_od.jpg: Vallejos 43"
+  ]
+ },
+ "kpj/normal/Processed_6125.48.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap10_gjb2_oi.jpg: Catipillán 4, Vallejos 25"
+  ]
+ },
+ "kpj/normal/Processed_6125.5.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap28_reacio_od.jpg: Vallejos 78"
+  ]
+ },
+ "kpj/normal/Processed_7225.16.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap17_cmv_congenito_oi.jpg: Vallejos 52"
+  ]
+ },
+ "kpj/normal/Processed_7225.7.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap22_apogeotropico_od.jpg: Vallejos 60"
+  ]
+ },
+ "kpj/normal/Processed_7325.10.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap12_esclerosis_multiple_od.jpg: Vallejos 30"
+  ]
+ },
+ "kpj/normal/Processed_7325.12.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap12_infarto_aica_od.jpg: Vallejos 32"
+  ]
+ },
+ "kpj/normal/Processed_7325.13.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap07_laberintitis_oi.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_7325.22.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap11_nf2_od.jpg: Catipillán 6"
+  ]
+ },
+ "kpj/normal/Processed_7325.38.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap06_muesca_4k_od.jpg: Vallejos 17"
+  ]
+ },
+ "kpj/normal/Processed_I0002.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap10_alport_oi.jpg: Catipillán 4, Vallejos 27"
+  ]
+ },
+ "viscaino/Datos/Testing/Normal/n10.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap34_honesto_od.jpg: Catipillán 6"
+  ]
+ },
+ "viscaino/Datos/Testing/Normal/n2.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap34_honesto_oi.jpg: Catipillán 6"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n100.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap32_vppb_oi.jpg: Vallejos 83"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n104.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap33_reposo_oi.jpg: Vallejos 88"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n142.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap31_meseta_od.jpg: Catipillán 6"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n144.jpg": {
+  "brillo": 1,
+  "contraste": 1,
+  "dx": 0.024144869215291756,
+  "dy": -0.006666666666666673,
+  "lado": "oi",
+  "nota": "",
+  "revisado": "2026-11-27",
+  "rot": 6,
+  "zoom": 1
+ },
+ "viscaino/Datos/Training-validation/Normal/n35.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap33_control_oi.jpg: Vallejos 86"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n36.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap34_exagera_oi.jpg: Catipillán 4"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n41.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap32_bilateral_oi.jpg: Vallejos 85"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n43.jpg": {
+  "lado": "oi",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap33_ingreso_od.jpg: Vallejos 91"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n44.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap31_meseta_oi.jpg: Catipillán 6"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n52.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap31_lenta_oi.jpg: Catipillán 4"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n56.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap34_hidrops_oi.jpg: Catipillán 16"
+  ]
+ },
+ "viscaino/Datos/Training-validation/Normal/n64.jpg": {
+  "lado": "od",
+  "origen": "revisión de colegas 2026-11-27 (sin confirmar)",
+  "revisores": [
+   "cap32_fragil_oi.jpg: Vallejos 84"
+  ]
+ }
+}

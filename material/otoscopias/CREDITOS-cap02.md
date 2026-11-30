@@ -20,12 +20,12 @@ versionan) y se guardaron en JPEG (calidad 90), con el lado mayor limitado a
 
 ## Archivos
 
-| Archivo | Caso | Hallazgo (rótulo del banco) | Banco | Ruta original (en `bancos/`) | Autor | Licencia |
-|---|---|---|---|---|---|---|
-| cap02_p35_od.jpg | 2.1, OD | Otitis media con efusión | KPJ | `kpj/otitis media effusion/Processed_11325.62.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
-| cap02_p35_oi.jpg | 2.1, OI | Otitis media con efusión | KPJ | `kpj/otitis media effusion/Processed_16725.5.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
-| cap02_otitis_media_aguda_od.jpg | 2.2, OD | Otitis media aguda | Polat | `basaran/eardrum/Abnormal/AOM/100_0122.png` | Polat K | CC BY 4.0 |
-| cap02_otitis_media_aguda_oi.jpg | 2.2, OI | Membrana timpánica normal | Polat | `basaran/eardrum/Normal/100_0024.png` | Polat K | CC BY 4.0 |
+| Archivo | Caso | Hallazgo (rótulo del banco) | Banco | Ruta original (en `bancos/`) | Reflejada | Autor | Licencia |
+|---|---|---|---|---|---|---|---|
+| cap02_p35_od.jpg | 2.1, OD | Otitis media con efusión | KPJ | `kpj/otitis media effusion/Processed_11325.62.jpg` | no | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| cap02_p35_oi.jpg | 2.1, OI | Otitis media con efusión | KPJ | `kpj/otitis media effusion/Processed_16725.5.jpg` | no | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| cap02_otitis_media_aguda_od.jpg | 2.2, OD | Otitis media aguda | Polat | `basaran/eardrum/Abnormal/AOM/100_0122.png` | no | Polat K | CC BY 4.0 |
+| cap02_otitis_media_aguda_oi.jpg | 2.2, OI | Membrana timpánica normal | Polat | `basaran/eardrum/Normal/100_0024.png` | sí | Polat K | CC BY 4.0 |
 
 Los bancos no informan de qué lado es cada oído ni si las dos fotos de un
 caso son de la misma persona: se eligieron por lo que muestran. El texto del

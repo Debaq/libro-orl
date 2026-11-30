@@ -2,6 +2,29 @@
 
 Lo que falta para que el libro esté listo. Se trabaja en el tomo II; el tomo I no se toca por ahora ("aún no decido nada").
 
+## Aviso desde LabSim: 8 pacientes nuevos de latencia media y tardía (2026-11-25)
+
+Para el OSCE de Electrofisiología (4-dic) se crearon en LabSim ocho pacientes de práctica con la vía central alterada. Hasta ahora solo Juan Raúl (cap. 30) y Alba Campos (cap. 28) tenían corticales alterados. **No son del libro**: están en la práctica libre de LabSim, en la carpeta "Latencias media y tardía (práctica, fuera del libro)" (casos 167 a 174 de producción). Se armaron con el editor real (escenarios centrales de `CaseProfile::CENTRAL_SCENARIOS`), cada uno con anamnesis para el chat.
+
+| Caso | Paciente | Edad | Cuadro periférico | Lo central |
+|---|---|---|---|---|
+| 167 | Jorge Cruz | 63 | presbiacusia leve | ACV temporal izquierdo: Na-Pa baja en C3 (efecto electrodo) |
+| 168 | Laura Contreras | 56 | normal | ACV temporoparietal derecho: Na-Pa baja en C4 |
+| 169 | Ángel Vega | 5 | disfunción tubaria leve (OME recurrente, tubos) | privación: P1 tardía (~250 ms) |
+| 170 | Irene Mendoza | 8 | GJB2 moderada, audífonos desde los 5 | privación: P1 tardía (~200 ms) |
+| 171 | Mónica García | 74 | presbiacusia leve | deterioro cognitivo: P300 ~415 ms y pequeña |
+| 172 | Ángel Rodríguez | 67 | presbiacusia leve | deterioro cognitivo: P300 ~445 ms |
+| 173 | Ignacio Salazar | 9 | normal | TPAC: MMN muy reducida, Na-Pa algo baja en C3 |
+| 174 | Blanca Vega | 12 | normal | TPAC: MMN reducida, P300 algo tardía |
+
+Cubren varios huecos de la sección "Para el libro, desde las clases de Electro" (más abajo): efecto electrodo en el MLR, P1 tardía y P300 lenta. **Falta decidir dónde van.** Él sugiere que quizás no entren como casos del libro, sino que se mencionen para practicar (por ejemplo en H14 o en el cap. 30: "practica en LabSim con…"). Mientras no estén en el catálogo del libro, no aparecen al entrar sin cuenta: hoy se practican solo con cuenta. Los pedidos (cuadro, edad, central, anamnesis) están en LabSim, `scripts/practica_lmt/`.
+
+## Aviso desde LabSim: inhibición residual del H06 (2026-11-13)
+
+Al docente le informaron que la inhibición residual se hace así, y LabSim ya la evalúa de esta forma (técnica T03): en el **mismo oído del acúfeno**, con un tono o ruido **una octava abajo** de su frecuencia. Se le dice al paciente *"Escuche mi pitido. Avíseme cuando solo escuche el mío y no el suyo"* y se sube hasta que contesta *"Ahora solo escucho el suyo"*. Desde ese nivel se suben **15 dB** y se deja sonar un minuto; después siguen las dos preguntas (al apagar y al minuto). El NME sigue siendo una medida aparte.
+
+El H06 (paso 5 de la acufenometría, el párrafo del LDL y el recuadro "Lo que dicen las normas") todavía dice "una octava por encima o por debajo" y "10 dB sobre el NME". Decidir si el libro se cambia. Detalle en LabSim, `docs/decisiones.md`.
+
 ## Exámenes previos de los pacientes en LabSim: revisar (2026-10-29)
 
 En la práctica libre de LabSim, la ficha de cada paciente del libro trae la hoja de los exámenes previos: los que el libro muestra y el capítulo no enseña (el paciente del cap. 11 viene al PEATC con su audiometría hecha) y los que cuenta su historia clínica ("{{-138}} Audiometría de base…": esa línea lleva su hoja). Se dibujan con este mismo motor de figuras. Tabla completa en LabSim, `scripts/libro/historia_examenes.json`; resumen en LabSim `docs/audiometria_previa.md`.
@@ -18,6 +41,8 @@ En la práctica libre de LabSim, la ficha de cada paciente del libro trae la hoj
 3. **Tamizajes:** 23 líneas ("AABR refiere OD y OI", "tamizaje escolar: no pasa") llevan una tarjeta con el resultado de cada oído, sin curva. Revisar dos inferencias: cap. 16 efusión, -18 ("refiere en el oído derecho": se puso OI pasa), y cap. 1 estenosis/atresia, -2900 (OD "no evaluable").
 
 ## Tomo II (caps. 1 a 38)
+
+0. **Otoscopías del lado contrario (revisión de colegas, 2026-11-27): hecho en el tomo II.** 98 fotos reflejadas (`Reflejada: sí` en `otoscopias/CREDITOS-casos.md` y en las tablas de los caps. 2 a 4; regeneradas con `armar_otoscopias.py`). Falta rearmar el tomo II para verlo. **Tomo I, sin tocar:** 10 fotos de las H usan la misma foto y el mismo lado que pacientes reflejados (`h3_p33_od`, `h9_p33_od`, `h12_p33_od`, `h24_p33_od`, `h3_p37_od`, `h24_p37_od`, `h2_p42_od`, `h3_p42_od`, `h4_p42_od`, `h12_p42_od`): cuando se retome el tomo I basta `python3 herramientas/armar_otoscopias.py h` (ya saben de qué oído es su foto, por `otoscopias/AJUSTES.json`), para que el paciente se vea igual en los dos tomos. **Ojo:** `armar_otoscopias.py` sin argumentos regenera también las del tomo I. **Página para revisar el oído de cada foto, girarla y ajustarla: `python3 herramientas/revisar_otoscopias.py` → http://127.0.0.1:8765** (guarda en `AJUSTES.json`, actualiza la columna Reflejada y regenera las fotos del tomo II); las 93 fotos del banco que señalaron los revisores están como «sin confirmar». Quedan del tema "Otoscopia: falta o mejorar" del consolidado (oídos sin foto, fotos poco nítidas, la duda de Jocelyn con el OD del caso 24.3).
 
 1. **Otoscopía de tres casos con efusión, sin decidir (2026-10-21: "ese es otro problema, luego").** Todos los pacientes de los caps. 1 a 34 llevan otoscopía (foto y descripción, `otoscopias/CREDITOS-casos.md` y `otoscopias/DESCRIPCIONES.md`), salvo estos tres, cuyo texto no dice qué se ve: cap16_efusion (20 días, OD refiere, timpanograma plano), cap17_efusion_neonatal (12 semanas, bilateral) y cap30_nino_otitis (7 años, "tímpanos opacos" hace 60 días, curva C bilateral). Falta decidir la descripción y si llevan foto de efusión del banco. Además, los autores revisan el lado de cada foto en `investigacion/otoscopias_revision/` (columna "Reflejada" + `herramientas/armar_otoscopias.py`).
 
@@ -61,3 +86,23 @@ En la práctica libre de LabSim, la ficha de cada paciente del libro trae la hoj
 
 Además: la revisión de fondo del texto como material docente (clínica correcta, tono del autor) todavía no la hace nadie del equipo.
 9. **Aviso desde LabSim (2026-11-05): las figuras de ABR y corticales del motor salen planas.** Desde el 2026-10-28 el ABR de LabSim registra con lo que está puesto en la pestaña Electrodos, y desde el 2026-11-05 también con los fonos de inserción: sin electrodos ni fonos, la curva sale plana (con los rótulos I-III-V encima de una línea recta). `motor/abr.py::_ventana` y `motor/cortical.py::_ventana` abren `AbrMainWindow` sin ponerlos. Arreglo: después de `w.la_super(...)`, llamar `w.montaje.de_libro(2)` y `w._con_montaje()` (es el montaje de rutina: piel preparada, Cz-mastoides-Fpz y los fonos enrollados cada uno en su oído). Las hojas que trae el paciente en LabSim (`scripts/libro/previos.py`) ya lo hacen por su cuenta; las figuras del libro hechas desde el 28-10 hay que rehacerlas.
+
+## Aviso desde LabSim (2026-11-16): anamnesis de sueño en los casos del cap. 38
+
+Para el práctico de polisomnografía se completó en la base de LabSim
+(`cases.data.Anamnesis.otros` de las fichas 159-162) lo que el alumno pregunta
+en la anamnesis de sueño y no estaba: corazón, talla y peso, alcohol, tabaco y
+drogas, orina nocturna y remedios para dormir (suspendidos por indicación de
+la secretaria). Si se quiere igual en el libro, copiarlo a
+`material/casos/generados/cap38_{roncador,moderado,grave,dudosa}.json` desde
+la base (no se tocó el libro).
+
+## Aviso desde LabSim (2026-11-27): H2, el Rinne va primero
+
+La autora del capítulo enseña **Rinne primero y después Weber**, como el
+protocolo ORL 2019 (él, 2026-11-27). H2 hoy dice "Weber primero" (BSA 2022,
+§ "1. Weber primero" y el Rinne desde el oído al que fue el Weber):
+corresponde cerrar `trabajo/notas/incongruencias_protocolo.md` #8 como
+"revertir" y dejar la BSA en "Lo que dicen las normas". LabSim ya exige el
+Rinne primero en el indicador de diapasones (`AcumetriaTecnica`, T07). No se
+tocó el capítulo.

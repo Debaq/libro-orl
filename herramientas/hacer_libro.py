@@ -404,6 +404,20 @@ FUENTE_OTO = {'KPJ': 'OtitisMediaKPJ (Kaggle, 2026)', 'Polat': 'eardrum (figshar
               'Viscaino': 'Ear imagery database (figshare, 2020)'}
 
 
+def _modificada(ruta):
+    """['girada', 'recortada', …] según otoscopias/AJUSTES.json (revisar_otoscopias.py)."""
+    try:
+        import armar_otoscopias
+    except ImportError:
+        return []
+    if not _OTO_AJ:
+        _OTO_AJ.append(armar_otoscopias.leer_ajustes())
+    return armar_otoscopias.modificada(_OTO_AJ[0].get(ruta))
+
+
+_OTO_AJ = []
+
+
 def otoscopias_datos():
     """{archivo: (normal, crédito)} de las tablas otoscopias/CREDITOS-*.md y
     {oído: descripción} de otoscopias/DESCRIPCIONES.md (él, 2026-10-21: todos
@@ -426,6 +440,10 @@ def otoscopias_datos():
                 credito = ', '.join(x for x in (f.get('Autor'), FUENTE_OTO.get(banco, banco), f.get('Licencia')) if x)
                 if (f.get('Reflejada') or '').lower().startswith('s'):
                     credito += ', reflejada horizontalmente'
+                # girada, recortada o aclarada en revisar_otoscopias.py (2026-11-27)
+                ruta = next((v.strip('`') for k, v in f.items() if k.startswith('Ruta original')), '')
+                for cosa in _modificada(ruta):
+                    credito += f', {cosa}'
                 fotos[celdas[0]] = (bool(re.search(r'\bnormal\b', hallazgo, re.I)), credito)
         arch = OTOSCOPIAS / 'DESCRIPCIONES.md'
         if arch.exists():

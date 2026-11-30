@@ -19,14 +19,14 @@ otro cambio (ni recorte ni ajuste de color).
 
 ## Archivos
 
-| Archivo | Caso | Hallazgo (rótulo del banco) | Banco | Ruta original (en `bancos/`) | Autor | Licencia |
-|---|---|---|---|---|---|---|
-| cap03_perforacion_od.jpg | 3.1, OD | Otitis media crónica inactiva (perforación seca) | KPJ | `kpj/chronic inactive otitis media/Processed_17525.12.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
-| cap03_perforacion_oi.jpg | 3.1, OI | Normal | KPJ | `kpj/normal/Processed_22125.3.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
-| cap03_timpanoesclerosis_od.jpg | 3.2, OD | Normal | Viscaino | `viscaino/Datos/Testing/Normal/n12.jpg` | Viscaino M, Auat Cheein F | CC0 1.0 |
-| cap03_timpanoesclerosis_oi.jpg | 3.2, OI | Miringoesclerosis | Viscaino | `viscaino/Datos/Training-validation/Myringosclerosis/mi140.jpg` | Viscaino M, Auat Cheein F | CC0 1.0 |
-| cap03_colesteatoma_od.jpg | 3.4, OD | Normal | KPJ | `kpj/normal/Processed_22125.55.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
-| cap03_colesteatoma_oi.jpg | 3.4, OI | Otitis media crónica con colesteatoma | KPJ | `kpj/chronic otitis media with cholesteatoma/Processed_24525.1.jpg` | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| Archivo | Caso | Hallazgo (rótulo del banco) | Banco | Ruta original (en `bancos/`) | Reflejada | Autor | Licencia |
+|---|---|---|---|---|---|---|---|
+| cap03_perforacion_od.jpg | 3.1, OD | Otitis media crónica inactiva (perforación seca) | KPJ | `kpj/chronic inactive otitis media/Processed_17525.12.jpg` | no | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| cap03_perforacion_oi.jpg | 3.1, OI | Normal | KPJ | `kpj/normal/Processed_22125.3.jpg` | no | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| cap03_timpanoesclerosis_od.jpg | 3.2, OD | Normal | Viscaino | `viscaino/Datos/Testing/Normal/n12.jpg` | no | Viscaino M, Auat Cheein F | CC0 1.0 |
+| cap03_timpanoesclerosis_oi.jpg | 3.2, OI | Miringoesclerosis | Viscaino | `viscaino/Datos/Training-validation/Myringosclerosis/mi140.jpg` | no | Viscaino M, Auat Cheein F | CC0 1.0 |
+| cap03_colesteatoma_od.jpg | 3.4, OD | Normal | KPJ | `kpj/normal/Processed_22125.55.jpg` | sí | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
+| cap03_colesteatoma_oi.jpg | 3.4, OI | Otitis media crónica con colesteatoma | KPJ | `kpj/chronic otitis media with cholesteatoma/Processed_24525.1.jpg` | no | Zaka Ur Rehman | CC BY-NC-SA 4.0 |
 
 Los bancos no informan de qué lado es cada oído ni si las dos fotos de un
 caso son de la misma persona: se eligieron por lo que muestran. El texto del
